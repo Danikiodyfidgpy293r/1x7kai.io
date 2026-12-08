@@ -15,7 +15,7 @@
   <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';">
     <meta name="referrer" content="no-referrer-when-downgrade">
     <meta name="application-name" content="1x7KaiSite">
     <meta name="X-XSS-Protection" content="1; mode=block">
